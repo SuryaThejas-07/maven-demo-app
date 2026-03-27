@@ -1,4 +1,4 @@
-package test.java.com.demo;
+package com.demo;
 
 import org.junit.jupiter.api.Test;
 import static org.junit.jupiter.api.Assertions.*;
